@@ -49,6 +49,10 @@ WINEPREFIX=~/.wine-clock wine 世界时钟2026.12.12-4版本.exe
 
 > 注：如果内核不支持 32 位 futex（部分容器/虚拟化环境），32 位 Wine 前缀会启动失败，此时可用 Wine 的 WoW64 模式（64 位进程承载 32 位 PE）运行。
 
+## 三平台汇总
+
+Windows / Linux / iOS 三个版本与下载入口：<https://hanyeguguang.github.io>
+
 ## 许可证
 
 本项目基于 [MIT License](LICENSE) 开源，Copyright (c) 2026 寒夜孤光 (HanYeGuGuang)。
